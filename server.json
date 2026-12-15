@@ -1,7 +1,7 @@
 {
   "v": 1,
   "server": "https://13-236-215-127.sslip.io",
-  "latest": "0.1.0",
+  "latest": "0.1.1",
   "min_app": "0.1.0",
   "download": "https://github.com/koossin/champions-overlay/releases/latest"
 }
