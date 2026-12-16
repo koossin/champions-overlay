@@ -58,4 +58,4 @@ OBS 없이 쓰려면 `ChampionsOverlay_캡처보드.exe`를 실행합니다. 자
 
 ---
 
-<sub>이 프로그램이 도움이 되었다면 [Buy Me a Coffee](https://buymeacoffee.com/koossin)로 응원할 수 있습니다.</sub>
+<sub>이 프로그램이 운영되는 서버비입니다. [Buy Me a Coffee](https://buymeacoffee.com/koossin) 감사합니다.</sub>
